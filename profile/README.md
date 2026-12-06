@@ -1,6 +1,6 @@
-# Noether Meridian
+# Noether Meridian Inc.
 
-Noether Meridian Inc. is a financial deep-tech company focused on advanced computing and technologies for financial markets.
+Noether Meridian is a financial deep-tech company developing advanced computational architectures and technologies for financial markets.
 
 Website: [noethermeridian.com](https://noethermeridian.com)
 
